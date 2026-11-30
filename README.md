@@ -16,7 +16,7 @@ I build responsive web applications, commercial websites, and practical software
 | **Simple Color Indicator** | Python, Tkinter, `webcolors` | Real-time desktop pixel color reader built to solve red-green colorblindness on meteorology weather maps. | [Repo](https://github.com/dylanalso/SimpleColorIndicator) |
 
 #### Additional Engineering & Hardware Highlights
-- **Commercial Web & Print Design (GoSitePros):** Contributed heavily to commercial websites including [Legends RV Resort](https://www.legendsrvresort.com/), [New Caney RV Park](https://www.newcaneyrvpark.com/), and [Warren's Ready Mix](https://www.warrensreadymix.com/)—plus designed the outdoor highway billboard for Warren's Ready Mix in Porter, TX.
+- **Commercial Web & Graphic Design (GoSitePros):** Contributed heavily to commercial websites including [Legends RV Resort](https://www.legendsrvresort.com/) and [New Caney RV Park](https://www.newcaneyrvpark.com/)—and created 100% of the graphic design plus the outdoor highway billboard for [Warren's Ready Mix](https://www.warrensreadymix.com/) in Porter, TX.
 - **Database Systems:** Designed and implemented a normalized 8-table MySQL clinical database (`FastTrack Urgent Care`) with EER supertype/subtype modeling and strict referential integrity.
 - **Embedded, IoT & Automotive Systems:** 50-ft WLED/ESP addressable LED run powered by a repurposed PC PSU with end-of-run power injection; Arduino solid-state relay full-size traffic light controller; BMW E46 DME swap/custom tune & full chassis rewire + BMW E84 FRM LED diagnostic coding.
 
