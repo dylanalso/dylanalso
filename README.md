@@ -12,7 +12,7 @@ I build responsive web applications, commercial websites, and practical software
 | --- | --- | --- | --- |
 | **Engivato PLLC** | Next.js, TypeScript, Keystatic CMS, GitHub Pages | Delivered production Jamstack lead-generation portal for an MEP engineering firm; live and handed off to the client. | [Live Site](https://engivato.com/) · [Repo](https://github.com/hslamy1983-oss/Engivato) |
 | **NextLVLShine** | HTML5, CSS3, JavaScript, GitHub Pages | Responsive commercial website and lead-capture experience built for a local pressure washing business. | [Live Site](https://nextlvlshine.com/) · [Repo](https://github.com/dylanalso/NEXTLVLSHINE) |
-| **CarKeeper** | Next.js, React, TypeScript, CSS, Cloudflare R2 | Passion-project vehicle maintenance tracker; live frontend deployed while migrating backend storage from Firebase to Cloudflare R2. | [Live Preview](https://carkeeper.org/) |
+| **CarKeeper** | Next.js, React, TypeScript, CSS, Cloudflare R2 | Passion-project vehicle maintenance tracker; live frontend deployed while migrating backend storage from Firebase to Cloudflare R2. | [Live Preview](https://carkeeper.org/) · [Repo](https://github.com/dylanalso/antigravity-car-keeper) |
 | **Simple Color Indicator** | Python, Tkinter, `webcolors` | Real-time desktop pixel color reader built to solve red-green colorblindness on meteorology weather maps. | [Repo](https://github.com/dylanalso/SimpleColorIndicator) |
 
 #### Additional Engineering & Hardware Highlights
